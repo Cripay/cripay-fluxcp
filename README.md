@@ -1,6 +1,6 @@
 # Cripay for FluxCP
 
-Accept USDT, USDC and BTC for Ragnarok Online servers (rAthena) running the FluxCP control panel. This is a FluxCP addon that sells donation credits packages paid in crypto: the player picks a package, pays in crypto on Cripay's checkout, and the donation credits are added to the account once, after the payment is confirmed by Cripay's signed webhook. A repeated webhook never adds them twice. Payments go straight to the server owner's own wallet.
+Crypto payment gateway for FluxCP. Accept USDT, USDC and Bitcoin payments for Ragnarok Online servers (rAthena) running the FluxCP control panel. This is a FluxCP addon that sells donation credits packages paid in crypto: the player picks a package, pays in crypto on Cripay's checkout, and the donation credits are added to the account once, after the payment is confirmed by Cripay's signed webhook. A repeated webhook never adds them twice. Payments go straight to the server owner's own wallet.
 
 - Product page: https://cripay.app/for/fluxcp
 - Setup guide: https://docs.cripay.app/docs/plugins/fluxcp
